@@ -55,7 +55,6 @@ def combine():
                 "work_formats": work_formats(v),
                 "role_ids": role_ids(v),
                 "company": (v.get("company") or {}).get("name"),
-                "published_at": (v.get("publicationTime") or {}).get("$"),
                 "responses_count": v.get("responsesCount"),
                 "total_responses_count": v.get("totalResponsesCount"),
                 "work_schedule": work_schedule(v),
