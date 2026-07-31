@@ -124,15 +124,8 @@ def collect(areas, roles, max_pages, target, delay):
 
 
 def main():
-    areas = [1, 2, 3, 4, 88, 53] 
-
-    missing_categories = {
-        "Финансы, бухгалтерия", "Юристы", "Управление персоналом, тренинги",
-        "Розничная торговля", "Страхование",
-        "Спортивные клубы, фитнес, салоны красоты", "Другое",
-    }
-    flat = json.loads((DATA_REFERENCE / "professional_roles_flat.json").read_text(encoding="utf-8"))
-    roles = [r["id"] for r in flat if r["category"] in missing_categories]
+    areas = [66, 76, 22]
+    roles = load_all_role_ids()
 
     max_pages = 10
     target = 0
